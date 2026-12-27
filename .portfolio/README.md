@@ -4,4 +4,4 @@ API de livraria com Django REST Framework para gerenciar livros, autores e busca
 
 ## Tags
 
-Python, Django, Django REST Framework, Swagger, API REST, Livraria
+Python, Django, Django REST Framework, Swagger, OpenAPI, SQLite
